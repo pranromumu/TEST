@@ -1,0 +1,13 @@
+# DevOps Mentor Studio — generated .gitignore
+node_modules/
+.env
+.env.local
+.env.*.local
+*.devops-backup-*
+.devops-staging/
+.devops-backups/
+.devops-assistant-state.json
+dist/
+build/
+.next/
+.nuxt/

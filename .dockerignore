@@ -1,0 +1,10 @@
+.git
+node_modules
+.env
+.env.*
+.devops-backups/
+.devops-staging/
+dist
+build
+.dockerignore
+README.md
